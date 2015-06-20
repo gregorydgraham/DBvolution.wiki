@@ -1,4 +1,4 @@
-DBvolution: Always Java, Never SQL
+[DBvolution: Always Java, Never SQL](http://dbvolution.gregs.co.nz)
 
 DBvolution is the database abstraction layer that reduces database access to simple java calls.
 
